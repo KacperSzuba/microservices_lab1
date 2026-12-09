@@ -1,0 +1,15 @@
+package com.example.resourceservice;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+/**
+ * Entry point for the Resource Service microservice.
+ */
+@SpringBootApplication
+public class ResourceServiceApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(ResourceServiceApplication.class, args);
+    }
+}

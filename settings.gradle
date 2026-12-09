@@ -1,0 +1,4 @@
+rootProject.name = 'microservices_lab1'
+
+include 'resource-service'
+include 'song-service'
